@@ -2,134 +2,160 @@
 
 # SkillLens AI – Resume Intelligence Platform
 
-**AI-Powered Resume Analysis, Skill Extraction, Job Matching and Interview Preparation**
+**An Intelligent Platform for Resume Analysis, Skill Assessment and Career Preparation**
 
-## 1. Project Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/React-18%2B-61DAFB?style=flat-square&logo=react" />
+  <img src="https://img.shields.io/badge/Vite-Build%20Tool-646CFF?style=flat-square&logo=vite" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript" />
+  <img src="https://img.shields.io/badge/Project-AI%20%26%20ML-blue?style=flat-square" />
+</p>
 
-SkillLens AI is a React-based frontend application designed to help students and job seekers understand their skills, analyze their resumes, explore suitable job opportunities, and prepare for interviews.
+## 1. Introduction
 
-The platform provides an interactive user interface where users can upload their resumes, view extracted skills, check job compatibility, practice interview questions, and track their career development.
+SkillLens AI is a web-based Resume Intelligence Platform developed to support students and job seekers in evaluating their professional profiles and preparing for career opportunities.
+
+The application provides an integrated interface for resume uploading, skill identification, job compatibility analysis, mock interview practice, and career development.
+
+Built using React.js and Vite, the frontend focuses on delivering a structured, responsive, and user-friendly experience.
 
 ## 2. Problem Statement
 
-Many students and job seekers face difficulties identifying the skills mentioned in their resumes, understanding their suitability for job roles, and preparing for technical interviews.
+Students and job seekers frequently face challenges in identifying relevant skills from their resumes, understanding job requirements, recognizing skill gaps, and preparing for technical interviews.
 
-Traditional resume evaluation and job searching can be time-consuming. SkillLens AI aims to provide a simple and user-friendly platform that brings resume analysis, skill insights, job matching, and interview preparation together.
+Traditional resume evaluation and career preparation processes often require multiple tools and manual effort.
+
+SkillLens AI addresses these challenges by bringing essential resume and career preparation functionalities together within a unified web application.
 
 ## 3. Project Objectives
 
-- Provide a professional and user-friendly resume analysis interface.
-- Allow users to register, log in, and log out.
-- Enable users to upload PDF and DOCX resumes.
-- Display extracted technical and professional skills.
-- Help users explore job-role compatibility.
-- Provide an interactive mock interview experience.
-- Generate resume analysis reports.
-- Support light and dark themes.
-- Provide career improvement insights and learning roadmaps.
+- Develop an interactive platform for resume analysis.
+- Provide a structured interface for identifying professional skills.
+- Present job compatibility information based on resume content.
+- Support interactive mock interview practice.
+- Display career insights and learning roadmaps.
+- Provide a simple and accessible user experience.
+- Generate downloadable resume analysis reports.
 
-## 4. Frontend Features
+## 4. Functional Modules
 
-### User Authentication Interface
-- Registration page.
-- Login page.
-- Logout functionality.
+### 4.1 User Authentication and Dashboard
+
+- Registration and login interface.
 - User profile display.
-- Dashboard access after login.
+- Logout functionality.
+- Dashboard navigation.
+- Light and dark theme support.
 
-### Resume Upload and Analysis Interface
-- Upload PDF and DOCX files.
-- Extract resume text in the browser.
-- Display resume analysis results.
-- Identify skills from resume content.
-- Show skill-related insights.
+### 4.2 Resume Analysis
 
-### Job Matching Interface
-- Display job matching information.
-- Compare resume skills with job requirements.
-- Show relevant job-role suggestions.
+- Resume upload in PDF and DOCX formats.
+- Browser-based document text extraction.
+- Resume content processing.
+- Skill identification interface.
+- Presentation of resume analysis results.
 
-### AI Mock Interview Interface
-- Display interview questions.
-- Support interview practice.
-- Provide speech input functionality.
-- Support spoken question playback.
-- Display interview feedback.
+### 4.3 Job Matching
 
-### Career Insights and Roadmap
-- Display skill insights.
-- Show career development suggestions.
-- Present learning roadmaps.
-- Help users identify skills to improve.
+- Job-role compatibility information.
+- Comparison of resume skills with job requirements.
+- Relevant job suggestions.
+- Identification of potential skill gaps.
 
-### User Interface and Experience
-- Responsive React interface.
-- Light and dark mode.
-- Professional navigation.
-- Interactive dashboard.
-- SkillLens AI branding.
+### 4.4 Mock Interview
 
-## 5. Frontend Workflow
+- Interactive interview question interface.
+- Interview practice functionality.
+- Speech input support.
+- Spoken question playback.
+- Interview feedback presentation.
+
+### 4.5 Career Insights and Learning Roadmap
+
+- Skill insights and career suggestions.
+- Learning roadmap presentation.
+- Professional development recommendations.
+- PDF report generation.
+
+## 5. Application Workflow
 
 ```text
-          Start Application
-                 |
-                 v
-          Welcome / Login
-                 |
-                 v
-          User Registration
-                 |
-                 v
-             Login
-                 |
-                 v
-            Dashboard
-                 |
-                 v
-          Upload Resume
-                 |
-                 v
-        Extract Resume Text
-                 |
-                 v
-          Resume Analysis
-                 |
-          +------+------+
-          |             |
-          v             v
-      Skill Insights  Job Matching
-          |             |
-          +------+------+
-                 |
-                 v
-         Mock Interview
-                 |
-                 v
-        Feedback and Roadmap
-                 |
-                 v
-           User Logout
+                    SKILLLENS AI
+                         |
+                         v
+                 User Authentication
+                         |
+                         v
+                     Dashboard
+                         |
+                         v
+                   Resume Upload
+                         |
+                         v
+                Document Processing
+                         |
+                         v
+                  Resume Analysis
+                         |
+              +----------+----------+
+              |          |          |
+              v          v          v
+          Skill       Job Role    Career
+        Extraction   Matching    Insights
+              |          |          |
+              +----------+----------+
+                         |
+                         v
+                  Mock Interview
+                         |
+                         v
+                 Feedback Display
+                         |
+                         v
+                 Learning Roadmap
+                         |
+                         v
+                  Career Growth
 ```
 
-## 6. Technologies Used
+## 6. Technology Stack
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
-| React.js | Building the user interface |
-| JavaScript | Application functionality |
-| HTML5 | Webpage structure |
-| CSS3 | Styling and responsive design |
-| Vite | Frontend development and build tool |
+| React.js | Component-based user interface |
+| JavaScript | Frontend application logic |
+| HTML5 | Document structure |
+| CSS3 | Layout and styling |
+| Vite | Development environment and build system |
 | React DOM | Rendering React components |
-| Lucide React | Icons |
-| PDF.js | Reading PDF documents |
-| Mammoth.js | Reading DOCX documents |
-| Tesseract.js | Browser-based OCR for scanned documents |
-| jsPDF | Generating PDF reports |
-| Browser Local Storage | Storing frontend preferences and demo account data |
+| Lucide React | Icon library |
+| PDF.js | PDF document processing |
+| Mammoth.js | DOCX document processing |
+| Tesseract.js | Optical character recognition |
+| jsPDF | PDF report generation |
+| Browser Local Storage | Frontend preferences and demo account data |
 
-## 7. Frontend Folder Structure
+## 7. Frontend Architecture
+
+The application follows a component-based frontend architecture.
+
+**Presentation Layer**
+
+Responsible for displaying application pages, navigation, forms, dashboards, and user interactions.
+
+**Application Logic Layer**
+
+Handles resume analysis logic, interview questions, feedback functionality, and report generation.
+
+**Document Processing Layer**
+
+Supports extracting content from PDF and DOCX documents and browser-based OCR functionality.
+
+**Browser Storage Layer**
+
+Maintains frontend preferences and demo account information using browser storage.
+
+## 8. Project Directory Structure
 
 ```text
 resume-skill-extractor-frontend/
@@ -159,111 +185,115 @@ resume-skill-extractor-frontend/
 └── server.mjs
 ```
 
-## 8. Description of Important Frontend Files
+## 9. File Descriptions
 
-| File | Description |
+| File | Responsibility |
 |---|---|
-| App.jsx | Main application component and user interface |
-| main.jsx | React application entry point |
-| styles.css | Application styling and layout |
-| analyzer.js | Resume text analysis and skill-related logic |
-| questions.js | Interview question data |
-| feedback.js | Interview feedback functionality |
-| report.js | PDF report generation |
-| Insights.jsx | Displays skill and career insights |
-| Roadmap.jsx | Displays career development roadmap |
-| index.html | Main HTML document |
-| package.json | Project dependencies and scripts |
-| server.mjs | Included Node.js service for frontend AI-related requests |
-| public/ | Stores logos, images and other static assets |
+| `App.jsx` | Main application component and interface management |
+| `main.jsx` | React application entry point |
+| `styles.css` | Application styling and visual presentation |
+| `analyzer.js` | Resume text analysis and skill-related processing |
+| `questions.js` | Interview question management |
+| `feedback.js` | Interview feedback functionality |
+| `report.js` | PDF report generation |
+| `Insights.jsx` | Career and skill insights interface |
+| `Roadmap.jsx` | Learning roadmap interface |
+| `index.html` | Main HTML document |
+| `package.json` | Project dependencies and scripts |
+| `public/` | Static images, logos and media assets |
+| `server.mjs` | Included Node.js service for AI-related requests |
 
-## 9. Installation and Setup
+## 10. Installation and Execution
 
-### Step 1: Install Node.js
+### System Requirements
 
-Download and install Node.js from:
+- Node.js
+- npm
+- Visual Studio Code
+- Modern web browser
 
-https://nodejs.org/
-
-Verify installation:
+### Step 1: Clone the Repository
 
 ```bash
-node -v
-npm -v
+git clone https://github.com/mamathadappili-rgb/SkillLens-AI--Frontend.git
 ```
 
-### Step 2: Open the Project
+### Step 2: Open the Project Directory
 
-Open the frontend project folder in Visual Studio Code.
+Navigate to the folder containing the `package.json` file.
+
+```bash
+cd SkillLens-AI--Frontend
+```
 
 ### Step 3: Install Dependencies
-
-Open the VS Code terminal and execute:
 
 ```bash
 npm install
 ```
 
-### Step 4: Start the Frontend Application
+### Step 4: Run the Development Server
 
 ```bash
 npm run dev
 ```
 
-### Step 5: Open in Browser
+### Step 5: Access the Application
 
-Open the local development URL displayed in the terminal. By default:
+Open the local development URL displayed in the terminal.
+
+Default URL:
 
 ```text
 http://localhost:5173
 ```
 
-## 10. Available NPM Commands
+## 11. Available Scripts
 
-| Command | Purpose |
+| Script | Description |
 |---|---|
-| `npm install` | Installs project dependencies |
-| `npm run dev` | Starts the Vite development server |
-| `npm run build` | Creates the production build |
-| `npm run preview` | Previews the production build |
+| `npm install` | Installs the required dependencies |
+| `npm run dev` | Starts the development server |
+| `npm run build` | Generates the production build |
+| `npm run preview` | Runs a local production preview |
 | `npm run server` | Starts the included Node.js service |
 
-## 11. Frontend Highlights
+## 12. User Interface Design
 
-- Modern React-based interface.
-- Interactive resume upload experience.
-- Browser-based resume text extraction.
-- Resume skill analysis interface.
-- Job matching interface.
-- Mock interview practice.
-- Interview feedback and career roadmap.
-- PDF report generation.
-- Light and dark theme support.
-- Responsive and user-friendly design.
+The frontend is designed with emphasis on usability, consistency, and accessibility.
 
-## 12. Future Enhancements
+- Structured navigation and dashboard layout.
+- Consistent visual branding.
+- Responsive interface design.
+- Light and dark appearance modes.
+- Interactive components and user feedback.
+- Organized presentation of resume and career information.
 
-- Improve resume analysis accuracy.
-- Add more job-role categories.
-- Provide advanced skill recommendations.
-- Improve interview evaluation.
-- Add more career development resources.
-- Enhance accessibility and mobile responsiveness.
-- Improve user profile and dashboard features.
+## 13. Future Scope
 
-## 13. Conclusion
+- Enhanced resume analysis and skill identification.
+- Expanded job-role matching capabilities.
+- Improved interview evaluation.
+- More detailed career analytics.
+- Personalized learning recommendations.
+- Additional document processing capabilities.
+- Improved mobile and cross-device compatibility.
 
-SkillLens AI provides a user-friendly frontend platform that brings resume analysis, skill insights, job matching, and interview preparation into one application.
+## 14. Conclusion
 
-The project focuses on simplifying the resume evaluation and career preparation experience through an interactive and professional web interface.
+SkillLens AI aims to simplify resume evaluation and career preparation through a centralized and interactive web application.
+
+By combining resume analysis interfaces, job matching, mock interviews, and career insights, the platform provides a structured environment for students and job seekers to understand their professional capabilities and work towards their career goals.
 
 ---
 
 **Project Name:** SkillLens AI – Resume Intelligence Platform
 
-**Project Type:** AI & ML Based Web Application
+**Project Domain:** Artificial Intelligence and Machine Learning
 
 **Frontend Framework:** React.js
 
 **Build Tool:** Vite
+
+**Repository:** [SkillLens AI – Frontend](https://github.com/mamathadappili-rgb/SkillLens-AI--Frontend)
 
