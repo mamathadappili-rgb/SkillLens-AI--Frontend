@@ -1,552 +1,269 @@
+
+
 # SkillLens AI – Resume Intelligence Platform
 
-An AI-assisted resume analysis and career guidance platform that helps candidates evaluate their resumes, identify skill gaps, match their qualifications with job descriptions, and prepare for interviews.
+**AI-Powered Resume Analysis, Skill Extraction, Job Matching and Interview Preparation**
 
-## 📌 Project Overview
+## 1. Project Overview
 
-SkillLens AI is designed to simplify resume analysis and improve job readiness. Users can upload their resumes, compare their skills with job requirements, view matching results, and receive recommendations to improve their career opportunities.
+SkillLens AI is a React-based frontend application designed to help students and job seekers understand their skills, analyze their resumes, explore suitable job opportunities, and prepare for interviews.
 
-The platform also provides career assistance, resume health checking, learning roadmaps, job-role comparisons, and mock interview practice.
+The platform provides an interactive user interface where users can upload their resumes, view extracted skills, check job compatibility, practice interview questions, and track their career development.
 
-## 🎯 Problem Statement
+## 2. Problem Statement
 
-Traditional resume screening involves manually reviewing resumes and comparing candidate qualifications with job requirements. This process can be time-consuming and makes it difficult for candidates to understand their skill gaps.
+Many students and job seekers face difficulties identifying the skills mentioned in their resumes, understanding their suitability for job roles, and preparing for technical interviews.
 
-SkillLens AI aims to simplify this process through automated resume text extraction, skill identification, job matching, and career guidance.
+Traditional resume evaluation and job searching can be time-consuming. SkillLens AI aims to provide a simple and user-friendly platform that brings resume analysis, skill insights, job matching, and interview preparation together.
 
-## 💡 Objectives
+## 3. Project Objectives
 
-- Automate resume text extraction and analysis.
-- Identify technical and soft skills.
-- Compare candidate skills with job descriptions.
-- Calculate resume-job matching scores.
-- Identify missing skills and skill gaps.
-- Provide resume improvement recommendations.
-- Support career guidance and learning roadmaps.
-- Provide mock interview practice.
-- Offer a user-friendly and responsive interface.
+- Provide a professional and user-friendly resume analysis interface.
+- Allow users to register, log in, and log out.
+- Enable users to upload PDF and DOCX resumes.
+- Display extracted technical and professional skills.
+- Help users explore job-role compatibility.
+- Provide an interactive mock interview experience.
+- Generate resume analysis reports.
+- Support light and dark themes.
+- Provide career improvement insights and learning roadmaps.
 
-## ✨ Key Features
+## 4. Frontend Features
 
-### 1. User Authentication
-- Registration and login interface.
-- User profile management.
+### User Authentication Interface
+- Registration page.
+- Login page.
 - Logout functionality.
-- Session persistence in the browser.
+- User profile display.
+- Dashboard access after login.
 
-### 2. Resume Analysis
-- Upload PDF and DOCX resumes.
-- Extract resume text.
-- Identify technical and soft skills.
-- Analyze resume information.
+### Resume Upload and Analysis Interface
+- Upload PDF and DOCX files.
+- Extract resume text in the browser.
+- Display resume analysis results.
+- Identify skills from resume content.
+- Show skill-related insights.
 
-### 3. Job Matching
+### Job Matching Interface
+- Display job matching information.
 - Compare resume skills with job requirements.
-- Calculate a matching percentage.
-- Display matched skills.
-- Identify missing skills.
-- Provide improvement suggestions.
+- Show relevant job-role suggestions.
 
-### 4. Resume Health Check
-- Check important resume sections.
-- Identify missing contact information.
-- Review education, skills and project details.
-- Provide resume quality suggestions.
+### AI Mock Interview Interface
+- Display interview questions.
+- Support interview practice.
+- Provide speech input functionality.
+- Support spoken question playback.
+- Display interview feedback.
 
-### 5. Role Comparison
-- Compare candidate skills with different job roles.
-- Identify skills required for specific career paths.
-- Highlight skill gaps.
+### Career Insights and Roadmap
+- Display skill insights.
+- Show career development suggestions.
+- Present learning roadmaps.
+- Help users identify skills to improve.
 
-### 6. Learning Roadmap
-- Identify skills that need improvement.
-- Suggest learning activities.
-- Provide a structured learning plan.
+### User Interface and Experience
+- Responsive React interface.
+- Light and dark mode.
+- Professional navigation.
+- Interactive dashboard.
+- SkillLens AI branding.
 
-### 7. AI Career Assistant
-- Answer career-related questions.
-- Provide resume and job preparation guidance.
-- Support local LLM integration through Ollama.
-
-### 8. AI Mock Interview
-- Practice interview questions.
-- Answer questions using text or supported speech input.
-- Listen to questions using browser text-to-speech.
-- Receive basic answer feedback and improvement suggestions.
-
-### 9. User Interface
-- Responsive design.
-- Light and dark themes.
-- Navigation dashboard.
-- Profile and settings pages.
-
-## 🔄 Project Workflow
-
-1. User opens the SkillLens AI application.
-2. User registers or logs in.
-3. User enters the dashboard.
-4. User uploads a resume in PDF or DOCX format.
-5. The application extracts resume text.
-6. User enters a target job description.
-7. The system identifies relevant skills.
-8. Resume skills are compared with job requirements.
-9. The system calculates a job matching score.
-10. Matched and missing skills are displayed.
-11. Recommendations are generated.
-12. User can explore career guidance and mock interview features.
-
-## 🏗️ System Architecture
+## 5. Frontend Workflow
 
 ```text
-                  USER
-                    |
-                    v
-             REACT FRONTEND
-                    |
-          +---------+----------+
-          |                    |
-          v                    v
-    RESUME UPLOAD         USER DASHBOARD
-          |
-          v
-     TEXT EXTRACTION
-          |
-          v
-      SKILL EXTRACTION
-          |
-          v
-    JOB DESCRIPTION
-       COMPARISON
-          |
-          v
-      MATCHING SCORE
-          |
-          v
-   ANALYSIS AND REPORT
-          |
-          v
-    CAREER GUIDANCE
+          Start Application
+                 |
+                 v
+          Welcome / Login
+                 |
+                 v
+          User Registration
+                 |
+                 v
+             Login
+                 |
+                 v
+            Dashboard
+                 |
+                 v
+          Upload Resume
+                 |
+                 v
+        Extract Resume Text
+                 |
+                 v
+          Resume Analysis
+                 |
+          +------+------+
+          |             |
+          v             v
+      Skill Insights  Job Matching
+          |             |
+          +------+------+
+                 |
+                 v
+         Mock Interview
+                 |
+                 v
+        Feedback and Roadmap
+                 |
+                 v
+           User Logout
 ```
 
-### Backend and AI Architecture
-
-```text
-              REACT FRONTEND
-                     |
-                     v
-                  REST API
-                     |
-              +------+------+
-              |             |
-              v             v
-          FLASK API      NODE SERVER
-              |             |
-              v             v
-        PYTHON SERVICES   OLLAMA
-              |
-       +------+------+
-       |             |
-       v             v
-  RESUME PARSER  SKILL EXTRACTOR
-       |             |
-       +------+------+
-              |
-              v
-         JOB MATCHER
-              |
-              v
-        SQLITE DATABASE
-```
-
-**Note:** The Flask backend and Node.js/Ollama server are separate implementations. The current frontend analysis request uses JSON, whereas the supplied Flask resume endpoint expects multipart file uploads. An API adapter or frontend request update is required to connect these implementations directly.
-
-## 🛠️ Technology Stack
+## 6. Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| HTML5 | Web page structure |
+| React.js | Building the user interface |
+| JavaScript | Application functionality |
+| HTML5 | Webpage structure |
 | CSS3 | Styling and responsive design |
-| JavaScript | Application logic |
-| React.js | Frontend development |
-| Vite | Development server and build tool |
-| Node.js | Local AI integration server |
-| Python | Backend programming |
-| Flask | REST API development |
-| SQLite | Database |
-| PDF.js | PDF text extraction |
-| Mammoth.js | DOCX text extraction |
-| Tesseract.js | Browser-based OCR |
-| Regular Expressions | Skill identification |
-| Ollama | Local language model integration |
-| Llama 3.2 | Local LLM model |
-| jsPDF | PDF report generation |
-| Git | Version control |
-| GitHub | Code hosting |
+| Vite | Frontend development and build tool |
+| React DOM | Rendering React components |
+| Lucide React | Icons |
+| PDF.js | Reading PDF documents |
+| Mammoth.js | Reading DOCX documents |
+| Tesseract.js | Browser-based OCR for scanned documents |
+| jsPDF | Generating PDF reports |
+| Browser Local Storage | Storing frontend preferences and demo account data |
 
-## 📁 Frontend Folder Structure
+## 7. Frontend Folder Structure
 
 ```text
-SkillLens-AI--Frontend/
+resume-skill-extractor-frontend/
 │
-├── .gitignore
-├── .vscode/
+├── public/
+│   ├── skilllens-mark.png
+│   ├── skilllens-logo.png
+│   ├── skilllens-assistant-mark.png
+│   └── login-bg-ribbons.mp4
+│
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── styles.css
+│   ├── analyzer.js
+│   ├── questions.js
+│   ├── feedback.js
+│   ├── report.js
+│   ├── Insights.jsx
+│   └── Roadmap.jsx
+│
+├── .env.example
+├── index.html
+├── package.json
 ├── package-lock.json
-│
-└── skilllensAI-frontend/
-    │
-    └── SkillLens_AI_Animated_Login_Mock_Interview/
-        │
-        └── resume-skill-extractor-frontend/
-            │
-            ├── public/
-            │   ├── skilllens-mark.png
-            │   ├── skilllens-logo.png
-            │   ├── skilllens-assistant-mark.png
-            │   └── login-bg-ribbons.mp4
-            │
-            ├── src/
-            │   ├── App.jsx
-            │   ├── main.jsx
-            │   ├── styles.css
-            │   ├── analyzer.js
-            │   ├── questions.js
-            │   ├── feedback.js
-            │   ├── report.js
-            │   ├── Insights.jsx
-            │   └── Roadmap.jsx
-            │
-            ├── .env.example
-            ├── index.html
-            ├── package.json
-            ├── package-lock.json
-            ├── README.md
-            └── server.mjs
+├── README.md
+└── server.mjs
 ```
 
-### Important Frontend Files
+## 8. Description of Important Frontend Files
 
 | File | Description |
 |---|---|
-| App.jsx | Main React application and interface |
+| App.jsx | Main application component and user interface |
 | main.jsx | React application entry point |
-| styles.css | Application styling |
-| analyzer.js | Resume analysis and skill comparison |
-| questions.js | Mock interview questions |
-| feedback.js | Interview answer feedback |
+| styles.css | Application styling and layout |
+| analyzer.js | Resume text analysis and skill-related logic |
+| questions.js | Interview question data |
+| feedback.js | Interview feedback functionality |
 | report.js | PDF report generation |
-| Insights.jsx | Resume insights and role comparison |
-| Roadmap.jsx | Learning roadmap |
-| server.mjs | Node.js server for local Ollama integration |
+| Insights.jsx | Displays skill and career insights |
+| Roadmap.jsx | Displays career development roadmap |
 | index.html | Main HTML document |
 | package.json | Project dependencies and scripts |
-| .env.example | Example environment configuration |
+| server.mjs | Included Node.js service for frontend AI-related requests |
+| public/ | Stores logos, images and other static assets |
 
-## 📁 Flask Backend Folder Structure
+## 9. Installation and Setup
 
-```text
-skilllens-ai-flask-backend/
-│
-├── app.py
-├── config.py
-├── requirements.txt
-├── README.md
-│
-├── database/
-│   ├── __init__.py
-│   ├── db.py
-│   └── skilllens.db
-│
-├── routes/
-│   ├── __init__.py
-│   ├── auth_routes.py
-│   ├── resume_routes.py
-│   ├── job_routes.py
-│   └── ai_routes.py
-│
-├── services/
-│   ├── __init__.py
-│   ├── resume_parser.py
-│   ├── skill_extractor.py
-│   ├── job_matcher.py
-│   └── ollama_service.py
-│
-└── uploads/
-```
+### Step 1: Install Node.js
 
-### Important Backend Files
+Download and install Node.js from:
 
-| File | Description |
-|---|---|
-| app.py | Initializes Flask and registers routes |
-| config.py | Backend configuration |
-| db.py | Database operations |
-| auth_routes.py | Registration and login APIs |
-| resume_routes.py | Resume analysis API |
-| job_routes.py | Job skill extraction API |
-| ai_routes.py | AI assistant API |
-| resume_parser.py | Extracts resume text |
-| skill_extractor.py | Identifies skills |
-| job_matcher.py | Calculates job matching results |
-| ollama_service.py | Communicates with Ollama |
-| requirements.txt | Python dependencies |
+https://nodejs.org/
 
-## 📥 Input and Output
-
-### Input
-
-- Candidate resume in PDF or DOCX format.
-- Job description.
-- User account information.
-- Interview answers.
-- Career-related questions.
-
-### Output
-
-- Extracted resume text.
-- Technical and soft skills.
-- Resume-job matching percentage.
-- Matched skills.
-- Missing skills.
-- Resume improvement suggestions.
-- Learning recommendations.
-- Interview feedback.
-- Downloadable analysis report.
-
-## 🧮 Job Matching Calculation
-
-The project uses a skill-based matching calculation.
-
-**Formula:**
-
-```text
-Match Score =
-(Number of Matched Required Skills /
- Total Number of Required Skills) × 100
-```
-
-**Example:**
-
-Required skills: Python, SQL, React, Docker, Machine Learning.
-
-Matched skills: Python, SQL, React.
-
-```text
-Match Score = (3 / 5) × 100
-
-Match Score = 60%
-```
-
-The matching percentage represents skill overlap, not a guaranteed probability of getting a job.
-
-## ⚙️ Installation and Setup
-
-### Prerequisites
-
-- Python 3.10 or later.
-- Node.js and npm.
-- Visual Studio Code.
-- Git.
-- Ollama (optional, for local LLM functionality).
-
-### Step 1: Clone the Frontend Repository
+Verify installation:
 
 ```bash
-git clone https://github.com/mamathadappili-rgb/SkillLens-AI--Frontend.git
+node -v
+npm -v
 ```
 
-### Step 2: Navigate to the Frontend Folder
+### Step 2: Open the Project
 
-```powershell
-cd SkillLens-AI--Frontend/skilllensAI-frontend/SkillLens_AI_Animated_Login_Mock_Interview/resume-skill-extractor-frontend
-```
+Open the frontend project folder in Visual Studio Code.
 
-### Step 3: Install Frontend Dependencies
+### Step 3: Install Dependencies
+
+Open the VS Code terminal and execute:
 
 ```bash
 npm install
 ```
 
-### Step 4: Start the Frontend
+### Step 4: Start the Frontend Application
 
 ```bash
 npm run dev
 ```
 
-Open the localhost URL displayed in the terminal. The default Vite address is:
+### Step 5: Open in Browser
+
+Open the local development URL displayed in the terminal. By default:
 
 ```text
 http://localhost:5173
 ```
 
-## 🤖 Optional Ollama Setup
+## 10. Available NPM Commands
 
-### Step 1: Install Ollama
+| Command | Purpose |
+|---|---|
+| `npm install` | Installs project dependencies |
+| `npm run dev` | Starts the Vite development server |
+| `npm run build` | Creates the production build |
+| `npm run preview` | Previews the production build |
+| `npm run server` | Starts the included Node.js service |
 
-Download Ollama:
+## 11. Frontend Highlights
 
-https://ollama.com/
+- Modern React-based interface.
+- Interactive resume upload experience.
+- Browser-based resume text extraction.
+- Resume skill analysis interface.
+- Job matching interface.
+- Mock interview practice.
+- Interview feedback and career roadmap.
+- PDF report generation.
+- Light and dark theme support.
+- Responsive and user-friendly design.
 
-### Step 2: Download the Model
+## 12. Future Enhancements
 
-```bash
-ollama pull llama3.2
-```
+- Improve resume analysis accuracy.
+- Add more job-role categories.
+- Provide advanced skill recommendations.
+- Improve interview evaluation.
+- Add more career development resources.
+- Enhance accessibility and mobile responsiveness.
+- Improve user profile and dashboard features.
 
-### Step 3: Start the Node.js Server
+## 13. Conclusion
 
-Open a separate terminal in the frontend directory:
+SkillLens AI provides a user-friendly frontend platform that brings resume analysis, skill insights, job matching, and interview preparation into one application.
 
-```bash
-npm run server
-```
-
-The server uses port 5000 and connects to the local Ollama service.
-
-### Step 4: Run the Frontend
-
-```bash
-npm run dev
-```
-
-Keep the required servers running while testing AI features.
-
-## 🐍 Flask Backend Setup
-
-The Flask backend is supplied separately from this frontend GitHub repository.
-
-### Step 1: Navigate to the Backend Directory
-
-```powershell
-cd skilllens-ai-flask-backend
-```
-
-### Step 2: Create a Virtual Environment
-
-```powershell
-python -m venv venv
-```
-
-### Step 3: Activate the Environment
-
-```powershell
-.\venv\Scripts\Activate.ps1
-```
-
-If PowerShell blocks activation:
-
-```powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\venv\Scripts\Activate.ps1
-```
-
-### Step 4: Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 5: Start the Backend
-
-```bash
-python app.py
-```
-
-### Step 6: Test the Backend
-
-```text
-http://127.0.0.1:5000/
-```
-
-Health check:
-
-```text
-http://127.0.0.1:5000/api/health
-```
-
-**Integration note:** Do not start the Flask server and Node.js server on port 5000 simultaneously. Configure separate ports and align the frontend API payload with the selected backend before using them together.
-
-## 🔗 Backend API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/` | Backend status |
-| GET | `/api/health` | API health check |
-| POST | `/api/auth/register` | User registration |
-| POST | `/api/auth/login` | User login |
-| POST | `/api/resume/analyze` | Resume analysis |
-| POST | `/api/jobs/skills` | Job skill extraction |
-| POST | `/api/assistant/ask` | AI assistant |
-
-### Resume Analysis Request
-
-The supplied Flask resume endpoint accepts multipart form data:
-
-```text
-resume: Uploaded PDF or DOCX file
-job_description: Target job description
-```
-
-### AI Assistant Request
-
-```json
-{
-  "question": "How can I improve my resume?",
-  "resume_analysis": {}
-}
-```
-
-## 🔐 Security Notes
-
-- The frontend demonstration authentication stores credentials in browser localStorage and is not suitable for production.
-- The Flask backend hashes passwords.
-- The Flask login implementation does not currently issue JWT tokens or persistent authenticated sessions.
-- Uploaded resumes are processed and deleted after processing.
-- Production deployment should include secure authentication, access control, upload validation, rate limiting, and protected configuration secrets.
-
-## 🚀 Future Enhancements
-
-- Advanced NLP-based resume understanding.
-- Semantic resume-job similarity using embeddings.
-- Fully integrated RAG-based career assistant.
-- Multi-agent resume analysis.
-- Advanced interview evaluation.
-- Multiple resume ranking.
-- Secure authentication and authorization.
-- Cloud deployment.
-- Improved resume recommendation engine.
-- Support for additional resume formats and languages.
-
-## 🎓 Applications
-
-- Student career preparation.
-- Resume improvement.
-- Job seekers.
-- Placement training.
-- Recruitment assistance.
-- Technical interview preparation.
-
-## 🏁 Conclusion
-
-SkillLens AI combines web development, resume processing, skill extraction, job matching, and AI-assisted career guidance into one platform.
-
-It helps candidates understand their qualifications, identify skill gaps, improve their resumes, and prepare for employment opportunities.
-
-## 👩‍💻 Project Information
-
-**Project Name:** SkillLens AI – Resume Intelligence Platform
-
-**Project Type:** AI and Machine Learning Based Web Application
-
-**Frontend:** React.js and Vite
-
-**Backend:** Python Flask
-
-**Database:** SQLite
-
-**AI Integration:** Ollama and Llama 3.2
-
-**Version Control:** Git and GitHub
+The project focuses on simplifying the resume evaluation and career preparation experience through an interactive and professional web interface.
 
 ---
 
-⭐ If you find this project useful, consider giving the repository a star!
+**Project Name:** SkillLens AI – Resume Intelligence Platform
+
+**Project Type:** AI & ML Based Web Application
+
+**Frontend Framework:** React.js
+
+**Build Tool:** Vite
+
